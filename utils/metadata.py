@@ -1,0 +1,1 @@
+# Placeholder for embedding metadata and cover art using mutagen
